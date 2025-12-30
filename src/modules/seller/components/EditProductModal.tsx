@@ -101,6 +101,7 @@ const EditProductModal: React.FC<EditProductModalProps> = ({
         // Upload new files to get secure URLs
         const uploadPromises = uploadable.map((it) => productApi.uploadImage(it.file));
         const uploadResponses = await Promise.all(uploadPromises);
+        const responses = [...uploadResponses];
 
         // Build images array with correct field names for backend
         const imagesPayload = imagesList.map((it) => {

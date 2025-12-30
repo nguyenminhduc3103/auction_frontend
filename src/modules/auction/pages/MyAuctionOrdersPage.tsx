@@ -100,7 +100,7 @@ export default function MyAuctionOrdersPage() {
             onPay={(txnId: string) => {
               navigate(`/deposit?txn=${txnId}`);
             }}
-            onDone={(txnId: string) => {
+            onDone={() => {
             }}
           />
         ))}

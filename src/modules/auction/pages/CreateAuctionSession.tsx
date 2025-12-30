@@ -75,13 +75,6 @@ export default function CreateAuctionSession({ onClose }: CreateAuctionSessionPr
         pageNum++;
       }
 
-      // Log product IDs for debugging
-      if (eligibleProducts && Array.isArray(eligibleProducts)) {
-        eligibleProducts.forEach((p, idx) => {
-          const legacyProduct = p as any;
-        });
-      }
-
       if (eligibleProducts.length === 0) {
         setErrors((prev) => ({
           ...prev,

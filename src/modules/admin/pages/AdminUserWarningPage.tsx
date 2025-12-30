@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getAllWarnings } from "@/api/modules/adminUserWarning.api";
 import type { UserWarningLogResponse } from "@/api/modules/adminUserWarning.api";
-import "@/modules/admin/styles/adminUserWarningPage.css";
+import "@/modules/admin/styles/AdminUserWarningPage.css";
 
 export default function AdminUserWarningPage() {
   const [warnings, setWarnings] = useState<UserWarningLogResponse[]>([]);

@@ -41,7 +41,7 @@ export default function SellerLayout() {
     const handleAcceptTerms = async () => {
         setUpgrading(true);
         try {
-            const response = await userApi.upgradeToSeller();
+            await userApi.upgradeToSeller();
 
             // Update local user state with new role
             if (user) {

@@ -97,7 +97,7 @@ const SellerOrders = (): React.ReactElement => {
 
         try {
             setUpdatingId(txnId);
-            const response = await transactionAfterAuctionApi.confirmShipped(txnId);
+            await transactionAfterAuctionApi.confirmShipped(txnId);
 
             setTransactions((prev) =>
                 prev.map((t) => ((t.id || t.txnId) === txnId ? { ...t, status: "SHIPPED" } : t))
